@@ -1,0 +1,1 @@
+Clothing,T-Shirt,1500.0,M,1
